@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Toby's Estate Coffee Roasters | Brand Hub - Design Templates</title>
+    <meta name="description"
+        content="Browse and access Canva design templates for international licensee partners. Filter by category, search by name or tag, and open templates directly in Canva.">
+
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:ital,wght@0,400..900;1,400..900&display=swap"
+        rel="stylesheet">
+
+    <!-- Styles -->
+    <link rel="stylesheet" href="styles.css">
+
+    <!-- Favicon (inline SVG) -->
+    <link rel="icon"
+        href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>📐</text></svg>">
+</head>
+
+<body>
+
+    <!-- Skip link for accessibility -->
+    <a class="skip-link" href="#template-grid">Skip to templates</a>
+
+    <!-- ── Brand Navigation Bar ────────────────────────────────────────── -->
+    <header class="brand-bar" role="banner">
+        <div class="brand-bar-inner">
+            <div class="brand-logo-group">
+                <img src="logo.png" alt="Toby's Estate Coffee" class="brand-logo">
+                <span class="brand-resource-text"><span class="brand-resource-divider">|</span> Brand Hub</span>
+            </div>
+
+            <button class="hamburger-menu" id="hamburger-menu" aria-label="Toggle Navigation" aria-expanded="false">
+                <span class="hamburger-line"></span>
+                <span class="hamburger-line"></span>
+                <span class="hamburger-line"></span>
+            </button>
+
+            <nav class="brand-nav" id="brand-nav" aria-label="Resource pages">
+                <a href="./" class="brand-nav-link active" aria-current="page">
+                    <span class="nav-icon">📐</span>
+                    Design Templates
+                </a>
+                <a href="https://tobysestatecoffee.github.io/recipe-guides/" class="brand-nav-link">
+                    <span class="nav-icon">☕</span>
+                    Cafè Recipes
+                </a>
+                <a href="https://tobysestatecoffee.github.io/coffee-philosophy/" class="brand-nav-link">
+                    <span class="nav-icon">🎥</span>
+                    Coffee Philosophy
+                </a>
+            </nav>
+        </div>
+    </header>
+
+    <!-- ── Page Hero ─────────────────────────────────────────────────────── -->
+    <section class="page-hero">
+        <div class="page-hero-inner">
+            <div class="hero-text">
+                <h1 class="page-title">Design Templates</h1>
+                <p class="page-subtitle">Browse and customise approved Canva templates for your local market.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- ── Toolbar ────────────────────────────────────────────────────── -->
+    <div class="toolbar" role="search">
+        <div class="toolbar-inner">
+            <div class="search-wrapper">
+                <span class="search-icon" aria-hidden="true">🔍</span>
+                <input type="search" class="search-input" id="search-input"
+                    placeholder="Search templates by name or category…" aria-label="Search templates">
+                <button class="search-clear" id="search-clear" aria-label="Clear search">×</button>
+            </div>
+            <select class="sort-select" id="sort-select" aria-label="Sort templates">
+                <option value="category" selected>View: By Category</option>
+                <option value="az">Sort: A → Z</option>
+                <option value="za">Sort: Z → A</option>
+            </select>
+        </div>
+    </div>
+
+    <!-- ── Category Chips ─────────────────────────────────────────────── -->
+
+    <!-- ── Active Filters ─────────────────────────────────────────────── -->
+    <div class="active-filters" id="active-filters" aria-live="polite">
+        <div class="active-filters-inner" id="active-filters-inner">
+            <!-- Rendered by JS -->
+        </div>
+    </div>
+
+    <!-- ── Template Grid ──────────────────────────────────────────────── -->
+    <main class="main-content" role="main">
+        <div class="template-grid" id="template-grid">
+            <!-- Rendered by JS -->
+        </div>
+    </main>
+
+    <!-- ── Footer ─────────────────────────────────────────────────────── -->
+    <footer class="site-footer" role="contentinfo">
+        &copy; 2026 Toby's Estate Coffee Roasters. All rights reserved.
+    </footer>
+
+    <!-- js-yaml CDN (lightweight YAML parser for client-side) -->
+    <script src="https://cdn.jsdelivr.net/npm/js-yaml@4.1.0/dist/js-yaml.min.js"></script>
+    <!-- App -->
+    <script src="app.js"></script>
+</body>
+
+</html>

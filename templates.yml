@@ -1,0 +1,101 @@
+templates:
+# Menus
+  - title: "Coffee Display Menu - Half Letter"
+    url: "https://www.canva.com/design/DAHAIHZ6Qxs/vy-dgzkhPtprSmaC0HE5Mw/view?utm_content=DAHAIHZ6Qxs&utm_campaign=designshare&utm_medium=link&utm_source=publishsharelink&mode=preview"
+    category: "Menus"
+    notes: "For display on counter"
+
+  - title: "Coffee Display Menu - A5"
+    url: "https://www.canva.com/design/DAHAIV_bgX4/YVQKd2BMuvcWPoY6Zv8Cgw/view?utm_content=DAHAIV_bgX4&utm_campaign=designshare&utm_medium=link&utm_source=publishsharelink&mode=preview"
+    category: "Menus"
+    notes: "For display on counter"
+
+  - title: "Food Menu - Letter"
+    url: "https://www.canva.com/design/DAHCNIozPmk/inTKHkJ3o0ocY6R5xLklaA/view?utm_content=DAHCNIozPmk&utm_campaign=designshare&utm_medium=link&utm_source=publishsharelink&mode=preview"
+    category: "Menus"        
+
+  - title: "Food Menu - A4"
+    url: "https://www.canva.com/design/DAHAUJqRak4/-qIl0G8jkxdWZfu5WhTUjA/view?utm_content=DAHAUJqRak4&utm_campaign=designshare&utm_medium=link&utm_source=publishsharelink&mode=preview"
+    category: "Menus"
+
+# Digital & Social
+  - title: "Text Overlay 1"
+    url: "https://www.canva.com/design/DAHAT6p7c-Q/D4ln_HGqb1xI9eoafwIQrw/view?utm_content=DAHAT6p7c-Q&utm_campaign=designshare&utm_medium=link&utm_source=publishsharelink&mode=preview"
+    category: "Digital & Social"
+    notes: "Post & Story Layouts"
+
+  - title: "Text Overlay 2"
+    url: "https://www.canva.com/design/DAHCMP2W6Bs/QjFfJR5p_Inw_LICwfuUqw/view?utm_content=DAHCMP2W6Bs&utm_campaign=designshare&utm_medium=link&utm_source=publishsharelink&mode=preview"
+    category: "Digital & Social"
+    notes: "Post & Story Layouts"
+
+  - title: "Coffee 1"
+    url: "https://www.canva.com/design/DAHCMidUva4/d9Jis42lLL2Qyo6uImMS0A/view?utm_content=DAHCMidUva4&utm_campaign=designshare&utm_medium=link&utm_source=publishsharelink&mode=preview"
+    category: "Digital & Social"
+    notes: "Post & Story Layouts"
+
+  - title: "Coffee 2"
+    url: "https://www.canva.com/design/DAHCMijgXnc/s2qOwuSwqho_WnQpXgA9iQ/view?utm_content=DAHCMijgXnc&utm_campaign=designshare&utm_medium=link&utm_source=publishsharelink&mode=preview"
+    category: "Digital & Social"
+    notes: "Post & Story Layouts"
+
+  - title: "Hiring"
+    url: "https://www.canva.com/design/DAHBuJJpbYg/vpuqkQLau1XUzlJYsfci9w/view?utm_content=DAHBuJJpbYg&utm_campaign=designshare&utm_medium=link&utm_source=publishsharelink&mode=preview"
+    category: "Digital & Social"
+    notes: "Post (Slideshow) & Story Layouts"
+
+  - title: "Event 1"
+    url: "https://www.canva.com/design/DAHCMsHyJ5U/GZfusZndmu8Ijvie_m8P1w/view?utm_content=DAHCMsHyJ5U&utm_campaign=designshare&utm_medium=link&utm_source=publishsharelink&mode=preview"
+    category: "Digital & Social"
+    notes: "Post & Story Layouts"
+
+  - title: "Event 2"
+    url: "https://www.canva.com/design/DAHCMqakjWs/GOzuCluglCIiFBp243dnyA/view?utm_content=DAHCMqakjWs&utm_campaign=designshare&utm_medium=link&utm_source=publishsharelink&mode=preview"
+    category: "Digital & Social"
+    notes: "Post & Story Layouts"
+
+  - title: "Holiday Notice"
+    url: "https://www.canva.com/design/DAHATu0lVYA/4WPGOp4-bkeFG0asCNFgRw/view?utm_content=DAHATu0lVYA&utm_campaign=designshare&utm_medium=link&utm_source=publishsharelink&mode=preview"
+    category: "Digital & Social"
+    notes: "Post & Story Layouts"
+
+  - title: "Opening Hours"
+    url: "https://www.canva.com/design/DAHCMlpdD9c/_jM82oEgTb_WgNUUghPwBQ/view?utm_content=DAHCMlpdD9c&utm_campaign=designshare&utm_medium=link&utm_source=publishsharelink&mode=preview"
+    category: "Digital & Social"
+    notes: "Post & Story Layouts"
+
+  - title: "Event Header"
+    url: "https://www.canva.com/design/DAHAPdLOeSA/uYbYi4efNAvJxWCWrIRyvA/view?utm_content=DAHAPdLOeSA&utm_campaign=designshare&utm_medium=link&utm_source=publishsharelink&mode=preview"
+    category: "Digital & Social"
+    notes: "For use on Eventbrite, Humanitix, etc"            
+
+# In‑store Signage
+  - title: "Service Information - 5x7"
+    url: "https://www.canva.com/design/DAHBoKZuQ4Y/_hopMROCg-NtC8rNmoxDuA/view?utm_content=DAHBoKZuQ4Y&utm_campaign=designshare&utm_medium=link&utm_source=publishsharelink&mode=preview"
+    category: "In‑store Signage"
+
+  - title: "Service Information - A5"
+    url: "https://www.canva.com/design/DAHCM69NlsA/ag3lyFVR7o6yg3WwKKZq1g/view?utm_content=DAHCM69NlsA&utm_campaign=designshare&utm_medium=link&utm_source=publishsharelink&mode=preview"
+    category: "In‑store Signage"    
+
+  - title: "Event Information - 5x7"
+    url: "https://www.canva.com/design/DAHCM0zFSz4/V2duP8YAUjNdWUGPBjbEDA/view?utm_content=DAHCM0zFSz4&utm_campaign=designshare&utm_medium=link&utm_source=publishsharelink&mode=preview"
+    category: "In‑store Signage"
+
+  - title: "Coffee Highlight - 5x7"
+    url: "https://www.canva.com/design/DAHBoILJhE8/KRosXbp1d28HMSTQ9CM3aQ/view?utm_content=DAHBoILJhE8&utm_campaign=designshare&utm_medium=link&utm_source=publishsharelink&mode=preview"
+    category: "In‑store Signage"
+
+  - title: "Coffee Highlight - A5"
+    url: "https://www.canva.com/design/DAHCM1Hn88A/fhETTNYlCsKVNhYMWQxZPQ/view?utm_content=DAHCM1Hn88A&utm_campaign=designshare&utm_medium=link&utm_source=publishsharelink&mode=preview"
+    category: "In‑store Signage"    
+
+  - title: "Single Origin Information - 5x7"
+    url: "https://www.canva.com/design/DAHBoXhjzMI/lvSxoiQLduyu1uqQlOooMg/view?utm_content=DAHBoXhjzMI&utm_campaign=designshare&utm_medium=link&utm_source=publishsharelink&mode=preview"
+    category: "In‑store Signage"
+    notes: "Espresso and Filter"
+
+  - title: "Single Origin Information - A5"
+    url: "https://www.canva.com/design/DAHCM8LBK2k/qfF-anLeRcO6Mksmvi0mKg/view?utm_content=DAHCM8LBK2k&utm_campaign=designshare&utm_medium=link&utm_source=publishsharelink&mode=preview"
+    category: "In‑store Signage"
+    notes: "Espresso and Filter"    

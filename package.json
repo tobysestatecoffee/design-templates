@@ -1,0 +1,17 @@
+{
+  "name": "canva-template-library",
+  "version": "1.0.0",
+  "description": "Template Library for International Licensee Partners",
+  "type": "module",
+  "scripts": {
+    "fetch-og": "node scripts/fetch-og.mjs",
+    "fetch-og:force": "node scripts/fetch-og.mjs --force",
+    "dev": "npx -y serve .",
+    "build": "node scripts/fetch-og.mjs"
+  },
+  "dependencies": {
+    "cheerio": "^1.0.0",
+    "js-yaml": "^4.1.0",
+    "p-limit": "^6.1.0"
+  }
+}
